@@ -33,7 +33,29 @@ Built and configured an Azure-hosted osTicket training environment to practice h
 
 ---
 
-### 2. Azure Network Protocol Analysis
+### 2. osTicket Installation & Configuration Lab
+
+**Technologies:** Microsoft Azure, Windows 11, IIS, PHP, MySQL, HeidiSQL, osTicket
+
+Deployed and configured an osTicket help desk environment on a Windows 11 virtual machine hosted in Microsoft Azure. Documented the installation process with step-by-step instructions and screenshots.
+
+**What I Practiced:**
+
+- Provisioning and accessing a Windows 11 virtual machine in Microsoft Azure
+- Installing and configuring Internet Information Services (IIS)
+- Configuring PHP and enabling required extensions
+- Installing MySQL and creating a database using HeidiSQL
+- Deploying osTicket and completing its web-based installation
+- Managing configuration-file permissions and removing installation files
+- Verifying successful installation through the osTicket Staff Control Panel
+
+**Skills developed:** Windows Administration, Microsoft Azure, IIS Configuration, PHP, MySQL, Application Deployment, File Permissions, and Technical Documentation.
+
+🔗 [View osTicket Installation & Configuration Lab](https://github.com/davionbrown/osticket-installation)
+
+---
+
+### 3. Azure Network Protocol Analysis
 
 **Technologies:** Microsoft Azure, Windows 11, Ubuntu Linux, Wireshark, TCP/IP
 
