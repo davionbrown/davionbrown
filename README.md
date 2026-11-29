@@ -1,184 +1,121 @@
-# Hello World 🌎, I'm Davion! 👋
+# Hello, I'm Davion! 👋🏾
 
-**Aspiring IT Support Specialist | Help Desk | Networking | Cloud Fundamentals**
+**Aspiring IT Support Specialist | Help Desk | Networking | Windows Administration**
 
-I'm an aspiring IT professional transitioning into technology, building hands-on skills in IT support, troubleshooting, networking, and systems administration through Calbright College, CourseCareers, and independent technical labs.
+I'm an aspiring IT professional transitioning into technology, building practical skills in IT support, networking, and systems administration through Calbright College, CourseCareers, and independent technical projects.
 
-My goal is to begin my career in Help Desk, IT Support, or Junior Network Support while continuing to develop my expertise in networking, cloud technologies, and cybersecurity.
+My focus is developing the troubleshooting, communication, and technical skills needed to support users, maintain IT systems, and resolve real-world technology problems.
 
-I use GitHub to document my hands-on projects, technical troubleshooting, and professional development.
-
----
-
-## 🖥️ Featured IT Projects
-
-### 1. osTicket Help Desk Administration & Ticket Lifecycle Lab
-
-**Technologies:** Microsoft Azure, Windows, osTicket, IIS, PHP, MySQL, HeidiSQL
-
-Built and configured an Azure-hosted osTicket training environment to practice help desk administration, incident management, user permissions, and technical documentation.
-
-**What I practiced:**
-- Installing and configuring a help desk ticketing system
-- Managing support departments, agents, roles, and teams
-- Configuring service-level agreements (SLAs) and help topics
-- Creating, assigning, escalating, and closing simulated support tickets
-- Investigating role-based access control (RBAC) and authorization issues
-- Documenting structured troubleshooting steps and simulated incident resolutions
-- Reviewing ticket audit trails and technician accountability
-
-**Skills developed:** Help Desk Support, Incident Management, osTicket, Ticket Lifecycle Management, RBAC, Troubleshooting, and Technical Documentation.
-
-🔗 [View osTicket Help Desk Administration & Ticket Lifecycle Lab](https://github.com/davionbrown/osTicket-help-desk-lab)
+I'm pursuing opportunities in IT Support, Help Desk, and Junior Network Support, with long-term interests in networking, systems administration, cloud technologies, and cybersecurity.
 
 ---
 
-### 2. Active Directory Deployment & Administration in Microsoft Azure
+## 💻 Featured IT Projects
 
-**Technologies:** Microsoft Azure, Windows Server 2022, Windows 11 Pro, Active Directory Domain Services, DNS, PowerShell, RDP
+### 1. Active Directory Deployment & Administration in Microsoft Azure
 
-Built and configured an Active Directory environment using Microsoft Azure to practice Windows domain administration, user management, and workstation authentication.
+**Technologies:** Microsoft Azure · Windows Server 2022 · Windows 11 Pro · Active Directory · DNS · PowerShell
 
-**What I practiced:**
+Deployed an Active Directory environment in Azure, promoted a Windows Server to a domain controller, configured DNS, and joined a Windows 11 workstation to the domain. Practiced user and computer administration, Organizational Units, security groups, Remote Desktop permissions, and PowerShell account provisioning.
 
-- Deploying Windows Server 2022 and Windows 11 virtual machines in Azure
-- Configuring virtual networking, static private IP addressing, and DNS
-- Installing Active Directory Domain Services and promoting a domain controller
-- Creating Organizational Units and managing domain administrator privileges
-- Joining a Windows 11 workstation to an Active Directory domain
-- Managing domain user accounts, security groups, and computer objects
-- Configuring Remote Desktop access for standard domain users
-- Automating employee account creation using PowerShell
-- Verifying successful domain authentication using `whoami`
+🔗 [View Active Directory Lab](https://github.com/davionbrown/active-directory-azure-lab)
 
-**Skills developed:** Active Directory Administration, Windows Server, User Provisioning, DNS Configuration, PowerShell, Windows Domain Authentication, and Technical Documentation.
+### 2. osTicket Help Desk Administration & Ticket Lifecycle Lab
 
-🔗 [View Active Directory Deployment & Administration Lab](https://github.com/davionbrown/active-directory-azure-lab)
+**Technologies:** Microsoft Azure · Windows · osTicket · IIS · PHP · MySQL
 
----
+Configured an Azure-hosted help desk training environment to practice incident management, ticket classification, escalation, user permissions, service-level agreements, and technical documentation.
+
+Simulated common IT support workflows, including ticket creation, assignment, troubleshooting, resolution, and closure.
+
+🔗 [View Help Desk Administration Lab](https://github.com/davionbrown/osTicket-help-desk-lab)
 
 ### 3. osTicket Installation & Configuration Lab
 
-**Technologies:** Microsoft Azure, Windows 11, IIS, PHP, MySQL, HeidiSQL, osTicket
+**Technologies:** Microsoft Azure · Windows 11 · IIS · PHP · MySQL · HeidiSQL
 
-Deployed and configured an osTicket help desk environment on a Windows 11 virtual machine hosted in Microsoft Azure. Documented the installation process with step-by-step instructions and screenshots.
+Installed and configured osTicket on an Azure Windows virtual machine, including web server configuration, PHP dependencies, database setup, file permissions, and installation verification.
 
-**What I Practiced:**
+Documented the deployment process with step-by-step instructions and screenshots.
 
-- Provisioning and accessing a Windows 11 virtual machine in Microsoft Azure
-- Installing and configuring Internet Information Services (IIS)
-- Configuring PHP and enabling required extensions
-- Installing MySQL and creating a database using HeidiSQL
-- Deploying osTicket and completing its web-based installation
-- Managing configuration-file permissions and removing installation files
-- Verifying successful installation through the osTicket Staff Control Panel
-
-**Skills developed:** Windows Administration, Microsoft Azure, IIS Configuration, PHP, MySQL, Application Deployment, File Permissions, and Technical Documentation.
-
-🔗 [View osTicket Installation & Configuration Lab](https://github.com/davionbrown/osticket-installation)
-
----
+🔗 [View osTicket Installation Lab](https://github.com/davionbrown/osticket-installation)
 
 ### 4. Azure Network Protocol Analysis
 
-**Technologies:** Microsoft Azure, Windows 11, Ubuntu Linux, Wireshark, TCP/IP
+**Technologies:** Microsoft Azure · Windows 11 · Ubuntu Linux · Wireshark · TCP/IP
 
-Built a hands-on networking lab using Microsoft Azure virtual machines and Wireshark to examine how devices communicate across networks.
+Deployed Windows and Linux virtual machines in Azure to explore virtual networking, connectivity, and network traffic analysis.
 
-**What I practiced:**
-- Deploying Windows 11 and Ubuntu virtual machines in Azure
-- Configuring Azure virtual networks and network security settings
-- Capturing and analyzing ICMP, SSH, DHCP, DNS, and RDP traffic
-- Inspecting network packets using Wireshark
-- Understanding how common networking protocols function
-- Connecting networking theory to observed network traffic
-- Developing familiarity with cloud-based networking environments
+Used Wireshark to capture and examine ICMP, SSH, DHCP, DNS, and RDP traffic while connecting networking concepts to observable packet behavior.
 
-**Skills developed:** Computer Networking, Network Protocols, Packet Analysis, Wireshark, Microsoft Azure, Linux, and Network Troubleshooting.
-
-🔗 [View Azure Network Protocol Analysis Lab](https://github.com/davionbrown/azure-network-protocol-analysis)
+🔗 [View Network Protocol Analysis Lab](https://github.com/davionbrown/azure-network-protocol-analysis)
 
 ---
 
 ## 🛠️ Technical Skills
 
-### IT Support & Troubleshooting
-- Help desk ticket management and incident documentation
-- Foundational hardware, software, and connectivity troubleshooting
-- User accounts, permissions, and access control
-- Structured troubleshooting methodology
-- Incident classification and escalation
+**IT Support & Troubleshooting**
+- Help desk ticketing and incident management
+- Hardware, software, and connectivity troubleshooting
+- User account administration and access permissions
+- Technical documentation and ticket escalation
 
-### Networking
+**Windows & Systems Administration**
+- Windows 10/11 and Windows Server 2022
+- Active Directory Domain Services (AD DS)
+- Organizational Units, security groups, and domain administration
+- DNS configuration and Windows domain authentication
+- PowerShell fundamentals and user provisioning
+- Remote Desktop Protocol (RDP)
+
+**Networking**
 - TCP/IP, DNS, DHCP, ICMP, SSH, and RDP
 - OSI and TCP/IP networking models
-- Network traffic inspection using Wireshark
-- IP addressing and networking fundamentals
-- Foundational network connectivity troubleshooting
+- IP addressing, subnetting, and connectivity testing
+- Network packet analysis using Wireshark
+- Azure virtual networks and network security groups
 
-### Cloud & Systems
+**Cloud, Tools & Platforms**
 - Microsoft Azure Virtual Machines
-- Windows administration fundamentals
-- Remote Desktop
+- Windows and Ubuntu Linux
 - Internet Information Services (IIS)
-- MySQL and HeidiSQL
-- Virtualization and cloud computing fundamentals
-- Active Directory Domain Services (AD DS)
-- Active Directory Users and Computers (ADUC)
-- Windows Server 2022
-- Domain user and computer administration
-- Organizational Units and security groups
-- PowerShell user provisioning
-
-### Tools & Platforms
-- Microsoft Azure
-- Wireshark
-- osTicket
-- Windows
-- GitHub
-- Remote Desktop
-- HeidiSQL
+- osTicket, MySQL, and HeidiSQL
+- GitHub and technical documentation
 
 ---
 
-## 📚 Currently Learning
+## 📚 Education & Professional Development
 
-I'm actively strengthening my technical knowledge through structured coursework and hands-on practice.
+**Calbright College — IT Support**
 
-**Current areas of study include:**
-- IT support and troubleshooting fundamentals
-- Computer hardware and operating systems
-- IPv4 addressing and network protocols
-- Windows administration
-- Networking and cloud infrastructure
-- CompTIA A+ exam objectives
-- Practical help desk and networking scenarios
+Currently building knowledge of computer hardware, operating systems, troubleshooting, networking, and technical support fundamentals.
 
-My learning approach includes technical labs, troubleshooting exercises, study notes, and reviewing the concepts behind each technology.
+**CourseCareers — IT Help Desk**
+
+Completed hands-on technical training involving Microsoft Azure, Active Directory, help desk ticketing, Windows administration, and networking.
+
+**CompTIA A+ — Exam Preparation**
+
+Continuing to strengthen foundational IT knowledge in preparation for CompTIA A+ certification.
 
 ---
 
 ## 🎯 Career Goals
 
-I'm working toward entry-level IT opportunities where I can apply my technical knowledge, continue learning from experienced professionals, and contribute to reliable technology support.
+I'm seeking an entry-level IT opportunity where I can apply my technical training, problem-solving abilities, and experience working with teams.
 
-**Target roles:**
-- Help Desk Technician
-- IT Support Specialist
-- Service Desk Analyst
-- Junior Network Technician
-- Network Operations Center (NOC) Technician
+**Target roles:** IT Support Technician · Help Desk Technician · IT Support Specialist · Service Desk Analyst · Junior Network Technician
 
-**Long-term interests:** Networking, systems administration, network operations, and cybersecurity.
+**Long-term direction:** Networking → Systems Administration / Network Operations → Cybersecurity
 
-I plan to continue building my technical portfolio as I gain additional hands-on experience and progress through my IT studies.
+My goal is to keep developing through hands-on experience, structured learning, and real-world technical challenges.
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm interested in connecting with IT professionals, recruiters, and others working in technical support, networking, and cybersecurity.
+I'm interested in connecting with IT professionals, recruiters, and others working in technical support, networking, and systems administration.
 
-🔗 [Connect with me on LinkedIn](https://www.linkedin.com/in/dalamonte4)
+🔗 [Connect with me on LinkedIn](https://www.linkedin.com/in/dalamonte4/)
 
-Thank you for visiting my GitHub profile!
+Thanks for visiting my GitHub profile!
