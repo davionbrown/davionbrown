@@ -33,7 +33,31 @@ Built and configured an Azure-hosted osTicket training environment to practice h
 
 ---
 
-### 2. osTicket Installation & Configuration Lab
+### 2. Active Directory Deployment & Administration in Microsoft Azure
+
+**Technologies:** Microsoft Azure, Windows Server 2022, Windows 11 Pro, Active Directory Domain Services, DNS, PowerShell, RDP
+
+Built and configured an Active Directory environment using Microsoft Azure to practice Windows domain administration, user management, and workstation authentication.
+
+**What I practiced:**
+
+- Deploying Windows Server 2022 and Windows 11 virtual machines in Azure
+- Configuring virtual networking, static private IP addressing, and DNS
+- Installing Active Directory Domain Services and promoting a domain controller
+- Creating Organizational Units and managing domain administrator privileges
+- Joining a Windows 11 workstation to an Active Directory domain
+- Managing domain user accounts, security groups, and computer objects
+- Configuring Remote Desktop access for standard domain users
+- Automating employee account creation using PowerShell
+- Verifying successful domain authentication using `whoami`
+
+**Skills developed:** Active Directory Administration, Windows Server, User Provisioning, DNS Configuration, PowerShell, Windows Domain Authentication, and Technical Documentation.
+
+🔗 [View Active Directory Deployment & Administration Lab](https://github.com/davionbrown/active-directory-azure-lab)
+
+---
+
+### 3. osTicket Installation & Configuration Lab
 
 **Technologies:** Microsoft Azure, Windows 11, IIS, PHP, MySQL, HeidiSQL, osTicket
 
@@ -55,7 +79,7 @@ Deployed and configured an osTicket help desk environment on a Windows 11 virtua
 
 ---
 
-### 3. Azure Network Protocol Analysis
+### 4. Azure Network Protocol Analysis
 
 **Technologies:** Microsoft Azure, Windows 11, Ubuntu Linux, Wireshark, TCP/IP
 
@@ -99,6 +123,12 @@ Built a hands-on networking lab using Microsoft Azure virtual machines and Wires
 - Internet Information Services (IIS)
 - MySQL and HeidiSQL
 - Virtualization and cloud computing fundamentals
+- Active Directory Domain Services (AD DS)
+- Active Directory Users and Computers (ADUC)
+- Windows Server 2022
+- Domain user and computer administration
+- Organizational Units and security groups
+- PowerShell user provisioning
 
 ### Tools & Platforms
 - Microsoft Azure
